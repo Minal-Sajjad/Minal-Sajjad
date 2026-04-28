@@ -1,16 +1,35 @@
-## Hi there 👋
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My CV</title>
+</head>
+<body style="font-family: Arial; margin: 40px;">
 
-<!--
-**Minal-Sajjad/Minal-Sajjad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+    <h1>Minal Sajjad</h1>
+    <p>Email: minalsajjad5@gmail.com</p>
 
-Here are some ideas to get you started:
+    <h2>Education</h2>
+    <ul>
+        <li>Matriculation - Station Girls Higher Secondary School</li>
+        <li>ICS with Physics - Global College</li>
+        <li>BSCS (Currently Studying) - Fatima Jinnah University</li>
+    </ul>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    <h2>Skills</h2>
+    <ul>
+        <li>Graphic Designing</li>
+        <li>Basic Programming</li>
+        <li>Web Development (Learning)</li>
+    </ul>
+
+    <h2>Interests</h2>
+    <ul>
+        <li>Graphic Design</li>
+        <li>Coding & Skill Development</li>
+    </ul>
+
+    <h2>About Me</h2>
+    <p>I am a passionate BSCS student with a strong interest in graphic design and programming. I am continuously working to improve my skills and build creative projects.</p>
+
+</body>
+</html>
